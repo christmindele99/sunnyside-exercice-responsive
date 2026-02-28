@@ -1,0 +1,313 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background: url(image-header.jpg) center/cover no-repeat;
+    height: 38rem;
+}
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    padding: 1.2rem;
+    align-items: center;
+}
+.img-barre{
+    display: none;
+}
+.nav-container{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+.nav-container a{
+    text-decoration: none;
+    color: white;
+    font-family: 'roboto';
+    font-weight: 600;
+}
+.boutton a{
+    background-color: #fff;
+    color: #000;
+    border-radius: 4rem;
+    padding: .7rem;
+    font-family: 'Aloka Gikairo';
+    letter-spacing: .2rem;
+}
+h1{
+    font-family: 'Aloka Gikairo';
+    text-align: center;
+    padding-top: 6rem;
+    color: white;
+    font-size: 3.5rem;
+    letter-spacing: .5rem;
+}
+.icon-arrow{
+    text-align: center;
+}
+.icon-arrow img{
+    height: 9rem;
+    padding-top: 2rem;
+}
+h2{
+    padding-top: 7rem;
+    padding-left: 2rem;
+    font-family: 'Aloka Gikairo';
+    font-size: 2.5rem;
+    letter-spacing: .1rem;
+}
+.paragraph-main{
+    margin-top: 1.5rem;
+    padding-left: 2rem;
+    font-size: 1.5rem;
+    font-family: 'roboto';
+    font-weight: 600;
+    color: #4b4b4b;
+    margin-bottom: 2rem;
+}
+.text-left a{
+    text-decoration: none;
+    padding-left: 2rem;
+    font-family: 'Aloka Gikairo';
+    color: inherit;
+}
+.text-right a{
+    text-decoration: none;
+    padding-left: 2rem;
+    font-family: 'Aloka Gikairo';
+    color: inherit;
+}
+.border{
+    border: 3px solid yellow;
+    border-radius: 10rem;
+    width: 7rem;
+    margin-left: 1.8rem;
+    margin-top: -.4rem;
+}
+.border-b{
+    border: 3px solid pink;
+    border-radius: 10rem;
+    width: 7rem;
+    margin-left: 1.8rem;
+    margin-top: -.4rem;
+}
+.text-image{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.text-image > div{
+    flex: 1;
+}
+.img-right img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.img-left img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.design{
+    background-image: url(image-graphic-design.jpg);
+}
+.img-container{
+    text-align: center;
+    padding-top: 22rem;
+    color: rgb(41, 74, 62);
+}
+.photography{
+    background-image: url(image-photography.jpg);
+}
+h3{
+    font-size: 1.5rem;
+    font-family: 'Aloka Gikairo';
+    letter-spacing: .1rem;
+}
+.paragraph-img{
+    font-family: 'roboto';
+    font-weight: 700;
+    line-height: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.3rem;
+    color: rgb(41, 74, 62);
+}
+.paragraph-img-photography{
+    font-family: 'roboto';
+    font-weight: 700;
+    line-height: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.3rem;
+    color: rgb(27, 54, 72);
+}
+h4{
+    text-align: center;
+    font-family: 'Aloka Gikairo';
+    padding: 4rem;
+    font-size: 1.2rem;
+    color: #858585;
+    letter-spacing: .2rem;
+}
+.figure-container{
+    display: flex;
+    justify-content: space-around;
+}
+.circle{
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.circle img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.paragraph-figure{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    font-family: 'roboto';
+    margin-top: 3.5rem;
+    font-weight: bold;
+    color: #858585;
+}
+.name{
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.3rem;
+    font-family: 'Aloka Gikairo';
+    color: #3d3d3d;
+    letter-spacing: .1rem;
+}
+.posts{
+    display: flex;
+    justify-content: space-around;
+    font-family: 'roboto';
+    color: #858585;
+}
+.name-post{
+    margin-top: 6rem;
+    margin-bottom: 4rem;
+}
+.image-quarts{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    height: auto;
+}
+.image-quarts img{
+    flex: 1;
+    min-width: 0;
+    height: 24rem;
+    object-fit: cover;
+    display: block;
+}
+footer{
+    background-color: rgb(100, 238, 192);
+}
+.logo-footer{
+    text-align: center;
+    padding-top: 3rem;
+}
+.logo-footer-container{
+    font-family: 'roboto';
+    font-weight: bolder;
+    font-size: 2rem;
+    color: rgb(49, 99, 82);
+    letter-spacing: -.1rem;
+}
+.nav-footer-container{
+    display: 
+    flex;
+    justify-content: center;
+    gap: 1.2rem;
+    list-style: none;
+    margin-top: 2.5rem;
+}
+.nav-footer-container a{
+    text-decoration: none;
+    font-family: 'roboto';
+    font-weight: bold;
+    color: rgb(49, 99, 82);
+    font-size: 1.3rem;
+}
+.icon-footer{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+    padding-bottom: 7.5rem;
+
+}
+.paragraph-footer-container{
+    text-align: center;
+    padding-bottom: 2.5rem;
+}
+.paragraph-footer-container a{
+    text-decoration: none;
+    color: rgb(58, 43, 226);
+}
+@media (min-width: 320px) and (max-width: 570px){
+    .img-barre{
+        display: block;
+    }
+    .nav-container{
+        display: none;
+    }
+    header{
+        height: 65rem;
+    }
+    h1{
+        font-size: 2rem;
+    }
+    .text-image{
+    display: grid;
+    grid-template-columns: 1fr;
+    }
+    .text-left{
+        order: 2;
+    }
+    .img-right{
+        order: 1;
+    }
+    .img-left{
+        order: 3;
+    }
+    .text-right{
+        order: 4;
+    }
+    .photography{
+        order: 5;
+    }
+    .design{
+        order: 6;
+    }
+    .text-left{
+        text-align: center;
+        padding-bottom: 1rem;
+    }
+    .border{
+        margin-left: 14rem;
+    }
+    .text-right{
+        text-align: center;
+        padding-bottom: 1rem;
+    }
+    .border-b{
+        margin-left: 14rem;  
+    }
+   .person-container{
+    display: flex;
+    flex-direction: column;
+   }
+   .image-quarts{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+   }
+   
+}
